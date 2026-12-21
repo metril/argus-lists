@@ -5,6 +5,7 @@ billeo.com
 ente.io
 fortnotes.com
 intuitivepassword.com
+ironvault.app
 keepass.info
 keepassdx.com
 keepassx.org
