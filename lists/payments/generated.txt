@@ -8,6 +8,7 @@ activa.si
 aeon.co.jp
 americanexpress.ch
 argentina.gob.ar
+at.govt.nz
 atentogutschein.de
 atomtech.in
 aupay.auone.jp
@@ -67,7 +68,6 @@ emvco.com
 en.help.roblox.com
 enroute.aircanada.com
 enzona.net
-eos.io
 esewa.com.np
 eurail.com
 ezipaywallet.com
@@ -81,6 +81,7 @@ frbservices.org
 galaxiamoneytree.co.kr
 garmin.com
 gcash.com
+geldkarte.de
 getipass.com
 ghipss.com
 girocard.eu
@@ -128,7 +129,6 @@ klimaticket.at
 korrigo.bzh
 kortimilli.tj
 kumamotoiccard.jp
-kwitt.de
 kyash.co
 kzm.kz
 lge.co.kr
@@ -141,12 +141,10 @@ mbway.pt
 meeza-eg.com
 metroinfo.co.nz
 mibim.pe
-mironline.ru
 mobib.be
 mobilians.co.kr
 monei.com
 moneo.com
-moneykit.net
 moneywalkie.com
 mpay.pl
 mpesa.in
@@ -207,12 +205,10 @@ platon.ru
 pluspay.com.tw
 poalimsites.co.il
 polregio.pl
-portal.kartaskup.pl
 postamat.it
 ppshk.com
 prestocard.ca
 prostir.gov.ua
-proton.be
 przelewy24.pl
 ptt.gov.tr
 qdtcn.com
@@ -222,7 +218,6 @@ quahl.com
 quicpay.jp
 quocard.com
 raschet.by
-rcykt.com
 remember.no
 remember.se
 remitchoice.com
@@ -240,12 +235,12 @@ septakey.org
 simplepay.hu
 simplygo.com.sg
 sitp.gov.co
-sixdots.be
 skyss.no
 slash.fi
 smart-code.jp
 smbc-card.com
 smbc.co.jp
+snapper.co.nz
 sofibanque.com
 sofizpay.com
 sofort.com
@@ -287,6 +282,7 @@ tosyukyo.or.jp
 touchandtravel.de
 toycard.co.jp
 toyokosoku.co.jp
+translink.com.au
 transportgzm.pl
 troyodeme.com
 txtag.org
@@ -315,4 +311,3 @@ xxka.com
 zalopay.vn
 zdmikp.bydgoszcz.pl
 zentoshin.com
-zhongtieyintong.com
