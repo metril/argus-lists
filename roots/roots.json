@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "serial": 2026121000,
- "generated_at": "2026-12-10T20:11:39Z",
+ "serial": 2026122400,
+ "generated_at": "2026-12-24T11:56:45Z",
  "sources": {
-  "ccadb_sha256": "83274f7caeebc04dfb2ce7981acb0955091a1bae0bb27ee02c36b7effcbcc09d",
+  "ccadb_sha256": "bb95a274873655f07ce1ade8e1bbb2238ec8b92fd2557903418c2c90ea3ae393",
   "certdata_rev": "6d177e33ab54b338edfee24dc3868585833636716a320a725137ab4a15927292"
  },
  "ct_logs": [
@@ -11,9 +11,9 @@
    "log_id": "+ZgQ1evkfhzxtCH/beNb+MHsluJeBNv8dW9r5FxlXMo=",
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEhv69aIT5VqkDal/4d7ah2Wl7eTJxB5eDkPybJgLXuIwgPrxmVMocOPc7s0q1wX87wKWimGNUBf8HvarCUVuhPQ==",
    "operator": "HARICA",
-   "state": "qualified",
+   "state": "usable",
    "type": "static",
-   "state_since": "2026-10-13T13:55:00Z",
+   "state_since": "2026-12-23T14:05:00Z",
    "temporal_interval": {
     "start": "2028-07-01T00:00:00Z",
     "end": "2029-01-01T00:00:00Z"
@@ -311,9 +311,9 @@
    "log_id": "GZ9TRtShpGoaPdygptJx/Taqms3LslRJmOM+dVHZi8k=",
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEGJlHidjMrZ5jsmI9rU6INoPHv7FJ6NxlueXO8+p3e7EcTRj6uR2r2tjVKZyMdFM7zPT3QjPgi4jgM/fwtr5DKw==",
    "operator": "HARICA",
-   "state": "qualified",
+   "state": "usable",
    "type": "static",
-   "state_since": "2026-10-13T13:55:00Z",
+   "state_since": "2026-12-23T14:05:00Z",
    "temporal_interval": {
     "start": "2028-01-01T00:00:00Z",
     "end": "2028-07-01T00:00:00Z"
@@ -791,9 +791,9 @@
    "log_id": "g92PTAqC4jctZFmPZBgRxF27h4JAz96XF7b9cOQAZ4c=",
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEp31CH7O1ZoSn90SXs7AxRbijXxYlV8UDMS0Q/zBGafU2yHlDzhGcoauEjpmjvH45TF7IamA8EVe4NjAaXWdAnw==",
    "operator": "HARICA",
-   "state": "qualified",
+   "state": "usable",
    "type": "static",
-   "state_since": "2026-10-13T13:55:00Z",
+   "state_since": "2026-12-23T14:05:00Z",
    "temporal_interval": {
     "start": "2027-01-01T00:00:00Z",
     "end": "2027-07-01T00:00:00Z"
@@ -920,18 +920,6 @@
    }
   },
   {
-   "log_id": "qCbL4wrGNRJGUz/gZfFPGdluGQgTxB3ZbXkAsxI8VSc=",
-   "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEp8wH8R6zfM+UhsQq5un+lPdNTDkzcgkWLi1DwyqU6T00mtP5/CuGjvpw4mIz89I6KV5ZvhRHt5ZTF6qe24pqiA==",
-   "operator": "Let's Encrypt",
-   "state": "usable",
-   "type": "static",
-   "state_since": "2025-11-27T03:00:00Z",
-   "temporal_interval": {
-    "start": "2026-06-17T00:00:00Z",
-    "end": "2026-12-16T00:00:00Z"
-   }
-  },
-  {
    "log_id": "r2eIO1ewTt2Pptl+9i6o64EKx3Fg8CReVdYML+eFhzo=",
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEO/t4Uwkoou78zkCchh9tfAKbIUJmbOoUAb8szD8StnnHFKAVY5kq1Ljs8YD7CfzdD7xcVjmQYpbtNUhxRMRtmA==",
    "operator": "Sectigo",
@@ -959,9 +947,9 @@
    "log_id": "sYdPqlxcQTingZPPo7kk2ImvyDNpOcfp+q0JVhrGpV4=",
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEzkHK2i2jO3Js7SToO7tc8d8qlxszbTjxt0wnnASCU+tIqKJLBJjmagsZsCGX7XrEK3mboD3p4Du7Viut6VcMGw==",
    "operator": "HARICA",
-   "state": "qualified",
+   "state": "usable",
    "type": "static",
-   "state_since": "2026-10-13T13:55:00Z",
+   "state_since": "2026-12-23T14:05:00Z",
    "temporal_interval": {
     "start": "2027-07-01T00:00:00Z",
     "end": "2028-01-01T00:00:00Z"
