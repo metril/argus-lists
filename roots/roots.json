@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "serial": 2026122400,
- "generated_at": "2026-12-24T11:56:45Z",
+ "serial": 2026122500,
+ "generated_at": "2026-12-25T11:47:46Z",
  "sources": {
   "ccadb_sha256": "bb95a274873655f07ce1ade8e1bbb2238ec8b92fd2557903418c2c90ea3ae393",
   "certdata_rev": "6d177e33ab54b338edfee24dc3868585833636716a320a725137ab4a15927292"
@@ -689,18 +689,6 @@
    "temporal_interval": {
     "start": "2028-07-01T00:00:00Z",
     "end": "2029-01-01T00:00:00Z"
-   }
-  },
-  {
-   "log_id": "bP5QGUOoXqkWvFLRM+TcyR7xQRx9JYQg0XOAnhgY6zo=",
-   "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEwR1FtiiMbpvxR+sIeiZ5JSCIDIdTAPh7OrpdchcrCcyNVDvNUq358pqJx2qdyrOI+EjGxZ7UiPcN3bL3Q99FqA==",
-   "operator": "Let's Encrypt",
-   "state": "usable",
-   "type": "static",
-   "state_since": "2025-11-27T03:00:00Z",
-   "temporal_interval": {
-    "start": "2026-06-18T00:00:00Z",
-    "end": "2026-12-17T00:00:00Z"
    }
   },
   {
