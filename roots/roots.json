@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "serial": 2026122500,
- "generated_at": "2026-12-25T11:47:46Z",
+ "serial": 2026122600,
+ "generated_at": "2026-12-26T11:15:53Z",
  "sources": {
-  "ccadb_sha256": "bb95a274873655f07ce1ade8e1bbb2238ec8b92fd2557903418c2c90ea3ae393",
+  "ccadb_sha256": "85193e12839f8689ab23dd98e5cb9c862be2ad3514eb0f932364b5eedf4019fd",
   "certdata_rev": "6d177e33ab54b338edfee24dc3868585833636716a320a725137ab4a15927292"
  },
  "ct_logs": [
@@ -23,9 +23,9 @@
    "log_id": "/Cvx3M57P/mNzO4pdqi0IuiOCa6pt5mhesjSWzqR+MA=",
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEffgZsTRT+6CoRLKvp2VwyZbkyvkf8HLcP6VirHDuMAvQ9jKleGpJ/XhA2ycs2DNcMyFnraw02UOVjqHVATKKBQ==",
    "operator": "Sectigo",
-   "state": "qualified",
+   "state": "usable",
    "type": "static",
-   "state_since": "2026-10-14T13:50:00Z",
+   "state_since": "2026-12-25T13:40:00Z",
    "temporal_interval": {
     "start": "2028-01-01T00:00:00Z",
     "end": "2028-07-01T00:00:00Z"
@@ -299,9 +299,9 @@
    "log_id": "G3i5n/pJwlzEUFl1q/10eRTf3fp7/dOdKjW5WQStPog=",
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEaQnfbBFBTK5HQP/VclILJBM+XaMfpGxuel793+IkpNv2DmHR55rR1t61qHp7DOvQq5gciEnkbTsWYPW9nii66g==",
    "operator": "Let's Encrypt",
-   "state": "qualified",
+   "state": "usable",
    "type": "static",
-   "state_since": "2026-10-14T13:50:00Z",
+   "state_since": "2026-12-25T13:40:00Z",
    "temporal_interval": {
     "start": "2027-12-16T00:00:00Z",
     "end": "2028-06-14T00:00:00Z"
@@ -491,9 +491,9 @@
    "log_id": "Mk28xZLuH+bg6aYx4WURJaunVGze9l0TxxGtWhs4aqk=",
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE91RAoG4RS78L2dnlvN9uR7kSdPglMOYAR1Bwbh7p5Dv2yehL3OF/EiSyHCU9SaP846hR7XMNSYMIO4uYCloGgQ==",
    "operator": "Sectigo",
-   "state": "qualified",
+   "state": "usable",
    "type": "static",
-   "state_since": "2026-10-14T13:50:00Z",
+   "state_since": "2026-12-25T13:40:00Z",
    "temporal_interval": {
     "start": "2028-01-01T00:00:00Z",
     "end": "2028-07-01T00:00:00Z"
@@ -599,9 +599,9 @@
    "log_id": "V+RgJ5TwE01vJbkN3nyKr9cuefY8ogzD9dFPs4lFv1U=",
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEn+NsNAQqvjgRLZOhS78P8JsdDwMXsASG3ZO1gqeH3dAu7MojoOV4gEZVnFtfO4KPc8pw632rpKsi2edP6rtjxg==",
    "operator": "Sectigo",
-   "state": "qualified",
+   "state": "usable",
    "type": "static",
-   "state_since": "2026-10-14T13:50:00Z",
+   "state_since": "2026-12-25T13:40:00Z",
    "temporal_interval": {
     "start": "2027-07-01T00:00:00Z",
     "end": "2028-01-01T00:00:00Z"
@@ -659,9 +659,9 @@
    "log_id": "Zw/v+c0tZeC4UfTSi9vY+BdtNeIL3fhbQhT74s+jXiM=",
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAENWGrBZrsi2C7vFdCeHyMu5wMDcs1DavVuy9ngm2zhXPrvO4e+uEouxgsHsan4P3OkKC5RoYolyxRaOmuC0ys5w==",
    "operator": "Sectigo",
-   "state": "qualified",
+   "state": "usable",
    "type": "static",
-   "state_since": "2026-10-14T13:50:00Z",
+   "state_since": "2026-12-25T13:40:00Z",
    "temporal_interval": {
     "start": "2028-07-01T00:00:00Z",
     "end": "2029-01-01T00:00:00Z"
@@ -683,9 +683,9 @@
    "log_id": "bHsR9YaIq7BLUlT3PyIbVVjgvpNRI3MlcGGfeugsbBA=",
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEI7iVUCkAaGP0gSWSox44MjTOQ5mngbn7cq9zS0Q3/+lMi3LNQ5J/yA8szRlS7HdkdnvfP4QFh4XMIbeCiYapYw==",
    "operator": "Sectigo",
-   "state": "qualified",
+   "state": "usable",
    "type": "static",
-   "state_since": "2026-10-14T13:50:00Z",
+   "state_since": "2026-12-25T13:40:00Z",
    "temporal_interval": {
     "start": "2028-07-01T00:00:00Z",
     "end": "2029-01-01T00:00:00Z"
@@ -707,9 +707,9 @@
    "log_id": "caQ99zUpUI88YXJqTPeP+cknbMBSwvd3Zql1T9QKkMM=",
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAENShXFppi9EOLfbZl/UeDbhMd20q28ZwfzBvZ5dxg05YwU2IlVRdUkzSDXHDw2n8S3AGjbEm7DeCwLdyrIWG09w==",
    "operator": "Let's Encrypt",
-   "state": "qualified",
+   "state": "usable",
    "type": "static",
-   "state_since": "2026-10-14T13:50:00Z",
+   "state_since": "2026-12-25T13:40:00Z",
    "temporal_interval": {
     "start": "2027-12-15T00:00:00Z",
     "end": "2028-06-15T00:00:00Z"
@@ -731,9 +731,9 @@
    "log_id": "d+CXC8fTD+AkXF2y76h1TAjrOpDdwSu11U7iiv4neHA=",
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAExL5FIuf80L4x6aTRFesgGQ+yrIvN5yNxaK71YLp83Y4+U36M0oYKLct3nn2OffTQDqrLPCx9GJeUwHAXlwgPHw==",
    "operator": "Let's Encrypt",
-   "state": "qualified",
+   "state": "usable",
    "type": "static",
-   "state_since": "2026-10-14T13:50:00Z",
+   "state_since": "2026-12-25T13:40:00Z",
    "temporal_interval": {
     "start": "2028-06-14T00:00:00Z",
     "end": "2028-12-20T00:00:00Z"
@@ -827,9 +827,9 @@
    "log_id": "k0C4iKejzC796l4cBupj6U7f6w4VXgIIZFIAYZlMotE=",
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEFiK9nBjtUDiFSLvuKxotVbJ2aX2ldnNhEa1KGSMfF1D3IDe/rFp6cbGJIPkLzwv8SZbXKbNbcz51kL1Wmukjrg==",
    "operator": "Sectigo",
-   "state": "qualified",
+   "state": "usable",
    "type": "static",
-   "state_since": "2026-10-14T13:50:00Z",
+   "state_since": "2026-12-25T13:40:00Z",
    "temporal_interval": {
     "start": "2027-01-01T00:00:00Z",
     "end": "2027-07-01T00:00:00Z"
@@ -863,9 +863,9 @@
    "log_id": "lU+RNjI2rVhXzDYVRyLcQOf5ugowsOdS+/DHSylmVrg=",
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE35R0yxGn1SeQHYGCO82O4hAP5Ace6KRMyVY1karr/hWvO8KEm+EWYbk2xrWnlVsyeeBPsR/nOZFoXgbSs1EKQg==",
    "operator": "Sectigo",
-   "state": "qualified",
+   "state": "usable",
    "type": "static",
-   "state_since": "2026-10-14T13:50:00Z",
+   "state_since": "2026-12-25T13:40:00Z",
    "temporal_interval": {
     "start": "2027-01-01T00:00:00Z",
     "end": "2027-07-01T00:00:00Z"
@@ -947,9 +947,9 @@
    "log_id": "tvzC6p+E49qX4wl/sfIW6R/w154KB0QDJbBvlPXmU8U=",
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEzAWvoYfHsDXwXaxHUTOAOYx+vESfGpSKTYPUwwDYIwKe1g4lsEmoMwlFJNP2wC8M3g721r663BQaU7I5tKa5jw==",
    "operator": "Sectigo",
-   "state": "qualified",
+   "state": "usable",
    "type": "static",
-   "state_since": "2026-10-14T13:50:00Z",
+   "state_since": "2026-12-25T13:40:00Z",
    "temporal_interval": {
     "start": "2027-07-01T00:00:00Z",
     "end": "2028-01-01T00:00:00Z"
@@ -971,9 +971,9 @@
    "log_id": "vey1qmLph0NZ/U7NvnDZ8G8+j71Fo6xrycKFEbx0wJw=",
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEnNwidB8P8uuMA2j+jT21aysX+4S1UcJTVvQdM+hfG/BUlJF43iCU6kUudwSgdL2cglVvlv8d+tVlqLkcTPn4tA==",
    "operator": "Let's Encrypt",
-   "state": "qualified",
+   "state": "usable",
    "type": "static",
-   "state_since": "2026-10-14T13:50:00Z",
+   "state_since": "2026-12-25T13:40:00Z",
    "temporal_interval": {
     "start": "2028-06-15T00:00:00Z",
     "end": "2028-12-21T00:00:00Z"
